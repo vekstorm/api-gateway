@@ -1,0 +1,6 @@
+# Servicio: api-gateway
+# Repo:    https://github.com/vekstorm/api-gateway.git
+# Rama:    main
+#
+# Tras clonar el repo raíz, clonar aquí:
+#   git clone https://github.com/vekstorm/api-gateway.git api-gateway
